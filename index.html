@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ArmorPop — Official</title>
+<meta name="description" content="ArmorPop — a Battle City-style top-down tank battle game. Defend your base, destroy enemy tanks across challenging stages.">
+<style>
+  :root{
+    --bg:#0e1116; --panel:#161b22; --line:#2a313c;
+    --text:#e6edf3; --muted:#9aa7b4; --accent:#f5a623; --accent2:#3fb950;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg);color:var(--text);line-height:1.6}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+  header{text-align:center;padding:64px 20px 40px;
+    background:radial-gradient(ellipse at top,#1c2530,transparent 70%)}
+  .logo{font-size:48px;font-weight:800;letter-spacing:1px;margin:0}
+  .logo span{color:var(--accent)}
+  .tag{color:var(--muted);font-size:18px;margin-top:8px}
+  .badge{display:inline-block;margin-top:18px;padding:6px 14px;border:1px solid var(--line);
+    border-radius:999px;color:var(--accent2);font-size:13px;letter-spacing:.5px}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:40px 0}
+  @media(max-width:600px){.cards{grid-template-columns:1fr}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+    padding:24px;transition:.2s;text-decoration:none;color:inherit;display:block}
+  .card:hover{border-color:var(--accent);transform:translateY(-2px)}
+  .card h3{margin:0 0 6px;font-size:20px}
+  .card p{margin:0;color:var(--muted);font-size:14px}
+  .about{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+    padding:28px;margin-bottom:40px}
+  .about h2{margin-top:0}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 20px 50px;
+    border-top:1px solid var(--line)}
+  footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1 class="logo">Armor<span>Pop</span></h1>
+    <p class="tag">A Battle City-style top-down tank battle game.</p>
+    <span class="badge">⬛ Defend the base · Destroy enemy tanks</span>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="about">
+    <h2>About the Game</h2>
+    <p>ArmorPop is a fast-paced, retro-inspired tank battle game. Command your tank,
+    defend your headquarters, and blast your way through waves of enemy armor across
+    increasingly challenging stages. Grab power-ups, fortify your base, and survive!</p>
+  </div>
+
+  <div class="cards">
+    <a class="card" href="privacy.html">
+      <h3>🔒 Privacy Policy</h3>
+      <p>How ArmorPop handles your data and protects your privacy.</p>
+    </a>
+    <a class="card" href="terms.html">
+      <h3>📜 Terms of Service</h3>
+      <p>The terms and conditions for playing ArmorPop.</p>
+    </a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 SaiGonTechLab · ArmorPop. All rights reserved.<br>
+    Contact: <a href="mailto:minhtu.bk14@gmail.com">minhtu.bk14@gmail.com</a></p>
+  </div>
+</footer>
+</body>
+</html>
